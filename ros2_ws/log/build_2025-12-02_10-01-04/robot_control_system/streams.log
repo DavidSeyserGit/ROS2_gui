@@ -1,0 +1,24 @@
+[2.679s] Invoking command in '/root/ros2_ws/robot_control_system': PYTHONPATH=/root/ros2_ws/build/robot_control_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/robot_control_system/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_control_system build --build-base /root/ros2_ws/build/robot_control_system/build install --record /root/ros2_ws/build/robot_control_system/install.log --single-version-externally-managed install_data
+[3.595s] running egg_info
+[3.669s] writing ../build/robot_control_system/robot_control_system.egg-info/PKG-INFO
+[3.670s] writing dependency_links to ../build/robot_control_system/robot_control_system.egg-info/dependency_links.txt
+[3.671s] writing entry points to ../build/robot_control_system/robot_control_system.egg-info/entry_points.txt
+[3.671s] writing requirements to ../build/robot_control_system/robot_control_system.egg-info/requires.txt
+[3.672s] writing top-level names to ../build/robot_control_system/robot_control_system.egg-info/top_level.txt
+[3.826s] reading manifest file '../build/robot_control_system/robot_control_system.egg-info/SOURCES.txt'
+[3.828s] writing manifest file '../build/robot_control_system/robot_control_system.egg-info/SOURCES.txt'
+[3.829s] running build
+[3.829s] running build_py
+[3.829s] copying robot_control_system/moveit_controller.py -> /root/ros2_ws/build/robot_control_system/build/lib/robot_control_system
+[3.830s] running install
+[3.848s] running install_lib
+[3.927s] copying /root/ros2_ws/build/robot_control_system/build/lib/robot_control_system/moveit_controller.py -> /root/ros2_ws/install/robot_control_system/lib/python3.12/site-packages/robot_control_system
+[3.928s] byte-compiling /root/ros2_ws/install/robot_control_system/lib/python3.12/site-packages/robot_control_system/moveit_controller.py to moveit_controller.cpython-312.pyc
+[3.931s] running install_data
+[3.931s] running install_egg_info
+[4.023s] removing '/root/ros2_ws/install/robot_control_system/lib/python3.12/site-packages/robot_control_system-0.0.0-py3.12.egg-info' (and everything under it)
+[4.024s] Copying ../build/robot_control_system/robot_control_system.egg-info to /root/ros2_ws/install/robot_control_system/lib/python3.12/site-packages/robot_control_system-0.0.0-py3.12.egg-info
+[4.025s] running install_scripts
+[4.506s] Installing control script to /root/ros2_ws/install/robot_control_system/lib/robot_control_system
+[4.507s] writing list of installed files to '/root/ros2_ws/build/robot_control_system/install.log'
+[4.575s] Invoked command in '/root/ros2_ws/robot_control_system' returned '0': PYTHONPATH=/root/ros2_ws/build/robot_control_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/robot_control_system/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_control_system build --build-base /root/ros2_ws/build/robot_control_system/build install --record /root/ros2_ws/build/robot_control_system/install.log --single-version-externally-managed install_data

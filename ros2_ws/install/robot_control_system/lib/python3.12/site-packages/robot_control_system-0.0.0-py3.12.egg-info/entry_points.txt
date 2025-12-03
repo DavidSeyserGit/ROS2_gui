@@ -1,0 +1,3 @@
+[console_scripts]
+control = robot_control_system.moveit_controller:main
+gui = robot_control_system.gui:main
